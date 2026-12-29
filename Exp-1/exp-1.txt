@@ -1,0 +1,163 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 12:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Link-local IPv6 Address . . . . . : fe80::4dee:7c20:1349:6f35%3
+   IPv4 Address. . . . . . . . . . . : 192.168.137.54
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : ARAVIND
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : D0-C1-B5-39-1C-CD
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #3
+   Physical Address. . . . . . . . . : DC-97-BA-E6-8B-7F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 12:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #4
+   Physical Address. . . . . . . . . : DE-97-BA-E6-8B-7E
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX201 160MHz
+   Physical Address. . . . . . . . . : DC-97-BA-E6-8B-7E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::4dee:7c20:1349:6f35%3(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.137.54(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 28 December 2026 10.36.01 AM
+   Lease Expires . . . . . . . . . . : 04 January 2027 10.36.14 AM
+   Default Gateway . . . . . . . . . : 192.168.137.1
+   DHCP Server . . . . . . . . . . . : 192.168.137.1
+   DHCPv6 IAID . . . . . . . . . . . : 48011194
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-C2-89-18-D0-C1-B5-39-1C-CD
+   DNS Servers . . . . . . . . . . . : fe80::121f:a1ec:600e:e39b%3
+                                       192.168.137.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+   Connection-specific DNS Suffix Search List :
+                                       mshome.net
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=22ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=33ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=19ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=22ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 19ms, Maximum = 33ms, Average = 24ms
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>nslookup google.com
+Server:  Gandham_Bharath
+Address:  fe80::121f:a1ec:600e:e39b
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::8b
+          2404:6800:4000:101f::71
+          2404:6800:4000:101f::66
+          2404:6800:4000:101f::8a
+          192.178.174.139
+          192.178.174.100
+          192.178.174.102
+          192.178.174.113
+          192.178.174.101
+          192.178.174.138
+
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>tracert google.com
+
+Tracing route to google.com [192.178.174.101]
+over a maximum of 30 hops:
+
+  1     4 ms     2 ms     2 ms  Gandham_Bharath.mshome.net [192.168.137.1]
+  2  Gandham_Bharath.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>getmac
+
+Physical Address    Transport Name                                          
+=================== ==========================================================
+DC-97-BA-E6-8B-7E   \Device\Tcpip_{04F7E17A-FD4A-4E94-A89C-B047E166A45C}    
+D0-C1-B5-39-1C-CD   Media disconnected                                      
+
+C:\Users\aravi\OneDrive\Desktop\CNLAB-1\Exp-1>
